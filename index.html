@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тандыр — ресторан национальной кухни</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">ТАНДЫР<span>·</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">О нас</a>
+        <a href="menu.html">Меню</a>
+        <a href="#gallery">Галерея</a>
+        <a href="booking.html" class="nav__cta">Забронировать</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <p class="hero__eyebrow">Воронеж · с 2010 года</p>
+      <h1 class="hero__title">Вкус традиций<br>в каждой тарелке</h1>
+      <p class="hero__text">Национальная кухня, приготовленная по семейным рецептам.</p>
+      <a href="booking.html" class="btn btn--gold">Забронировать столик</a>
+    </div>
+    <div class="hero__scroll">Прокрутите вниз ↓</div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="about__text reveal">
+        <p class="section__eyebrow">01 — О нас</p>
+        <h2 class="section__title">Ресторан,<br>где готовят с душой</h2>
+        <p>Мы готовим по рецептам, которые передаются в наших семьях из поколения в поколение. Тандыр, казан, живые специи и свежие продукты.</p>
+        <p>Каждое блюдо — это история. Приходите попробовать.</p>
+      </div>
+      <div class="about__stats reveal">
+        <div class="stat"><span class="stat__num">15</span><span class="stat__label">лет готовим</span></div>
+        <div class="stat"><span class="stat__num">80+</span><span class="stat__label">блюд в меню</span></div>
+        <div class="stat"><span class="stat__num">4.8</span><span class="stat__label">рейтинг гостей</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="menu-preview">
+    <div class="container">
+      <p class="section__eyebrow">02 — Меню</p>
+      <h2 class="section__title reveal">Попробуйте лучшее</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/dish-plov.jpg')"></div>
+          <div class="card__body">
+            <h3>Плов по-домашнему</h3>
+            <p>450 ₽</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/dish-shashlik.jpg')"></div>
+          <div class="card__body">
+            <h3>Шашлык из баранины</h3>
+            <p>620 ₽</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/dish-samsa.jpg')"></div>
+          <div class="card__body">
+            <h3>Самса с мясом</h3>
+            <p>180 ₽</p>
+          </div>
+        </article>
+      </div>
+      <a href="menu.html" class="btn btn--ghost">Всё меню →</a>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <p class="section__eyebrow">03 — Галерея</p>
+      <h2 class="section__title reveal">Атмосфера</h2>
+      <div class="gallery">
+        <div class="gallery__item reveal" style="background-image:url('assets/gallery-1.jpg')"></div>
+        <div class="gallery__item reveal" style="background-image:url('assets/gallery-2.jpg')"></div>
+        <div class="gallery__item reveal" style="background-image:url('assets/gallery-3.jpg')"></div>
+        <div class="gallery__item reveal" style="background-image:url('assets/gallery-4.jpg')"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="reviews">
+    <div class="container">
+      <p class="section__eyebrow">04 — Отзывы</p>
+      <h2 class="section__title reveal">Что говорят гости</h2>
+      <div class="reviews">
+        <blockquote class="review reveal">
+          <p>«Плов — как у бабушки. Порции огромные, цены честные.»</p>
+          <footer>— Дмитрий, Воронеж</footer>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Лучшая самса в городе. И чай с травами — отдельная любовь.»</p>
+          <footer>— Алина, Москва</footer>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Атмосфера тёплая, персонал внимательный. Вернусь с семьёй.»</p>
+          <footer>— Сергей, Липецк</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="index.html" class="logo">ТАНДЫР<span>·</span></a>
+        <p>ул. Кирова, 25<br>Воронеж</p>
+      </div>
+      <div>
+        <p class="footer__label">Контакты</p>
+        <a href="tel:+74732000000">+7 (473) 200-00-00</a>
+        <a href="mailto:hello@tandyr.ru">hello@tandyr.ru</a>
+      </div>
+      <div>
+        <p class="footer__label">Навигация</p>
+        <a href="menu.html">Меню</a>
+        <a href="booking.html">Бронирование</a>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Тандыр. Курсовой проект.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — Тандыр</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">ТАНДЫР<span>·</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html#about">О нас</a>
+        <a href="menu.html">Меню</a>
+        <a href="index.html#gallery">Галерея</a>
+        <a href="booking.html" class="nav__cta active">Забронировать</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="section__eyebrow">Бронирование</p>
+      <h1 class="section__title">Забронируйте<br>столик</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container booking">
+      <form class="form" id="bookingForm" novalidate>
+        <div class="form__row">
+          <label class="field">
+            <span>Имя</span>
+            <input type="text" name="name" id="name" placeholder="Дмитрий Смирнов" required>
+            <small class="error" data-for="name"></small>
+          </label>
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" id="phone" placeholder="+7 (___) ___-__-__" required>
+            <small class="error" data-for="phone"></small>
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Дата</span>
+            <input type="date" name="date" id="date" required>
+            <small class="error" data-for="date"></small>
+          </label>
+          <label class="field">
+            <span>Время</span>
+            <input type="time" name="time" id="time" min="10:00" max="23:00" required>
+            <small class="error" data-for="time"></small>
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Гостей</span>
+            <input type="number" name="guests" id="guests" min="1" max="12" value="2" required>
+            <small class="error" data-for="guests"></small>
+          </label>
+          <label class="field">
+            <span>Зона</span>
+            <select name="zone" id="zone" required>
+              <option value="">Выберите зону</option>
+              <option value="hall">Основной зал</option>
+              <option value="terrace">Терраса</option>
+              <option value="vip">VIP-комната</option>
+            </select>
+            <small class="error" data-for="zone"></small>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Пожелания</span>
+          <textarea name="notes" rows="3" placeholder="Детский стул, торт на день рождения…"></textarea>
+        </label>
+
+        <button type="submit" class="btn btn--gold btn--full">Забронировать</button>
+      </form>
+
+      <aside class="summary" id="summary">
+        <p class="summary__label">Ваша бронь</p>
+        <ul class="summary__list">
+          <li><span>Дата</span><b id="sumDate">—</b></li>
+          <li><span>Время</span><b id="sumTime">—</b></li>
+          <li><span>Гостей</span><b id="sumGuests">—</b></li>
+          <li><span>Зона</span><b id="sumZone">—</b></li>
+        </ul>
+        <p class="summary__note">Бронь держим 20 минут. Отмена — по звонку.</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="modal" id="modal">
+    <div class="modal__box">
+      <h2>Спасибо!</h2>
+      <p>Столик забронирован. Мы позвоним для подтверждения.</p>
+      <button class="btn btn--gold" id="modalClose">Закрыть</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a href="index.html" class="logo">ТАНДЫР<span>·</span></a><p>ул. Кирова, 25<br>Воронеж</p></div>
+      <div><p class="footer__label">Контакты</p><a href="tel:+74732000000">+7 (473) 200-00-00</a><a href="mailto:hello@tandyr.ru">hello@tandyr.ru</a></div>
+      <div><p class="footer__label">Навигация</p><a href="menu.html">Меню</a><a href="booking.html">Бронирование</a></div>
+    </div>
+    <p class="footer__copy">© 2026 Тандыр. Курсовой проект.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
